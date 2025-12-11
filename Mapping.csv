@@ -1,0 +1,731 @@
+Product,Correct Sub-System Mapping,Correct Product_Category Mapping 
+TC52/57 Mufasa,Acoustics and Audio,Handheld
+TC52/57 Mufasa,Antenna,Handheld
+TC52/57 Mufasa,Battery and Interconnect,Handheld
+TC52/57 Mufasa,Camera and Proximity Sensor,Handheld
+TC52/57 Mufasa,Connectors and Flex Plating,Handheld
+TC52/57 Mufasa,Cradles and Interconnect,Handheld
+TC52/57 Mufasa,Display,Handheld
+TC52/57 Mufasa,Enclosure,Handheld
+TC52/57 Mufasa,GPS,Handheld
+TC52/57 Mufasa,Health Care,Handheld
+TC52/57 Mufasa,Keypad,Handheld
+TC52/57 Mufasa,Labels and Regulatory,Handheld
+TC52/57 Mufasa,Memory and SIM Card,Handheld
+TC52/57 Mufasa,Metal and Mag Frame,Handheld
+TC52/57 Mufasa,PCB Design and Components,Handheld
+TC52/57 Mufasa,Power,Handheld
+TC52/57 Mufasa,Power Adaptors,Handheld
+TC52/57 Mufasa,Scan Exit Window and Lens,Handheld
+TC52/57 Mufasa,"Soft Goods, Straps and Stylus",Handheld
+TC52/57 Mufasa,Switch,Handheld
+TC52/57 Mufasa,Touch Panel,Handheld
+TC52/57 Mufasa,Trigger,Handheld
+TC52/57 Mufasa,Ultrasonic Welding,Handheld
+TC52/57 Mufasa,USB,Handheld
+TC52/57 Mufasa,Vehicle and Cable Adapter,Handheld
+TC52/57 Mufasa,"VHB, Fasteners and Adhesives",Handheld
+TC52/57 Mufasa,Wi-Fi,Handheld
+EC50/55,Acoustics and Audio,Handheld
+EC50/55,Antenna,Handheld
+EC50/55,Battery and Interconnect,Handheld
+EC50/55,Camera and Proximity Sensor,Handheld
+EC50/55,Connectors and Flex Plating,Handheld
+EC50/55,Cradles and Interconnect,Handheld
+EC50/55,Display,Handheld
+EC50/55,Enclosure,Handheld
+EC50/55,GPS,Handheld
+EC50/55,Health Care,Handheld
+EC50/55,Keypad,Handheld
+EC50/55,Labels and Regulatory,Handheld
+EC50/55,Memory and SIM Card,Handheld
+EC50/55,Metal and Mag Frame,Handheld
+EC50/55,PCB Design and Components,Handheld
+EC50/55,Power,Handheld
+EC50/55,Power Adaptors,Handheld
+EC50/55,Scan Exit Window and Lens,Handheld
+EC50/55,"Soft Goods, Straps and Stylus",Handheld
+EC50/55,Switch,Handheld
+EC50/55,Touch Panel,Handheld
+EC50/55,Trigger,Handheld
+EC50/55,Ultrasonic Welding,Handheld
+EC50/55,USB,Handheld
+EC50/55,Vehicle and Cable Adapter,Handheld
+EC50/55,"VHB, Fasteners and Adhesives",Handheld
+EC50/55,Wi-Fi,Handheld
+ET40/45,Acoustics and Audio,Tablet
+ET40/45,Antenna,Tablet
+ET40/45,Battery and Interconnect,Tablet
+ET40/45,Camera and Proximity Sensor,Tablet
+ET40/45,Connectors and Flex Plating,Tablet
+ET40/45,Cradles and Interconnect,Tablet
+ET40/45,Display,Tablet
+ET40/45,Enclosure,Tablet
+ET40/45,GPS,Tablet
+ET40/45,Health Care,Tablet
+ET40/45,Keypad,Tablet
+ET40/45,Labels and Regulatory,Tablet
+ET40/45,Memory and SIM Card,Tablet
+ET40/45,Metal and Mag Frame,Tablet
+ET40/45,PCB Design and Components,Tablet
+ET40/45,Power,Tablet
+ET40/45,Power Adaptors,Tablet
+ET40/45,Scan Exit Window and Lens,Tablet
+ET40/45,"Soft Goods, Straps and Stylus",Tablet
+ET40/45,Switch,Tablet
+ET40/45,Touch Panel,Tablet
+ET40/45,Ultrasonic Welding,Tablet
+ET40/45,USB,Tablet
+ET40/45,Vehicle and Cable Adapter,Tablet
+ET40/45,"VHB, Fasteners and Adhesives",Tablet
+ET40/45,Wi-Fi,Tablet
+TC58,Acoustics and Audio,Handheld
+TC58,Antenna,Handheld
+TC58,Battery and Interconnect,Handheld
+TC58,Camera and Proximity Sensor,Handheld
+TC58,Connectors and Flex Plating,Handheld
+TC58,Cradles and Interconnect,Handheld
+TC58,Display,Handheld
+TC58,Enclosure,Handheld
+TC58,GPS,Handheld
+TC58,Health Care,Handheld
+TC58,Keypad,Handheld
+TC58,Labels and Regulatory,Handheld
+TC58,Memory and SIM Card,Handheld
+TC58,Metal and Mag Frame,Handheld
+TC58,PCB Design and Components,Handheld
+TC58,Power,Handheld
+TC58,Power Adaptors,Handheld
+TC58,Scan Exit Window and Lens,Handheld
+TC58,"Soft Goods, Straps and Stylus",Handheld
+TC58,Switch,Handheld
+TC58,Touch Panel,Handheld
+TC58,Trigger,Handheld
+TC58,Ultrasonic Welding,Handheld
+TC58,USB,Handheld
+TC58,Vehicle and Cable Adapter,Handheld
+TC58,"VHB, Fasteners and Adhesives",Handheld
+TC58,Wi-Fi,Handheld
+TC73/78,Acoustics and Audio,Handheld
+TC73/78,Antenna,Handheld
+TC73/78,Battery and Interconnect,Handheld
+TC73/78,Camera and Proximity Sensor,Handheld
+TC73/78,Connectors and Flex Plating,Handheld
+TC73/78,Cradles and Interconnect,Handheld
+TC73/78,Display,Handheld
+TC73/78,Enclosure,Handheld
+TC73/78,GPS,Handheld
+TC73/78,Health Care,Handheld
+TC73/78,Keypad,Handheld
+TC73/78,Labels and Regulatory,Handheld
+TC73/78,Memory and SIM Card,Handheld
+TC73/78,Metal and Mag Frame,Handheld
+TC73/78,PCB Design and Components,Handheld
+TC73/78,Power,Handheld
+TC73/78,Power Adaptors,Handheld
+TC73/78,Scan Exit Window and Lens,Handheld
+TC73/78,"Soft Goods, Straps and Stylus",Handheld
+TC73/78,Switch,Handheld
+TC73/78,Touch Panel,Handheld
+TC73/78,Trigger,Handheld
+TC73/78,Ultrasonic Welding,Handheld
+TC73/78,USB,Handheld
+TC73/78,Vehicle and Cable Adapter,Handheld
+TC73/78,"VHB, Fasteners and Adhesives",Handheld
+TC73/78,Wi-Fi,Handheld
+TC77,Acoustics and Audio,Handheld
+TC77,Antenna,Handheld
+TC77,Battery and Interconnect,Handheld
+TC77,Camera and Proximity Sensor,Handheld
+TC77,Connectors and Flex Plating,Handheld
+TC77,Cradles and Interconnect,Handheld
+TC77,Display,Handheld
+TC77,Enclosure,Handheld
+TC77,GPS,Handheld
+TC77,Health Care,Handheld
+TC77,Keypad,Handheld
+TC77,Labels and Regulatory,Handheld
+TC77,Memory and SIM Card,Handheld
+TC77,Metal and Mag Frame,Handheld
+TC77,PCB Design and Components,Handheld
+TC77,Power,Handheld
+TC77,Power Adaptors,Handheld
+TC77,Scan Exit Window and Lens,Handheld
+TC77,"Soft Goods, Straps and Stylus",Handheld
+TC77,Switch,Handheld
+TC77,Touch Panel,Handheld
+TC77,Trigger,Handheld
+TC77,Ultrasonic Welding,Handheld
+TC77,USB,Handheld
+TC77,Vehicle and Cable Adapter,Handheld
+TC77,"VHB, Fasteners and Adhesives",Handheld
+TC77,Wi-Fi,Handheld
+L10 Android,Acoustics and Audio,Tablet
+L10 Android,Antenna,Tablet
+L10 Android,Battery and Interconnect,Tablet
+L10 Android,Camera and Proximity Sensor,Tablet
+L10 Android,Connectors and Flex Plating,Tablet
+L10 Android,Cradles and Interconnect,Tablet
+L10 Android,Display,Tablet
+L10 Android,Enclosure,Tablet
+L10 Android,GPS,Tablet
+L10 Android,Health Care,Tablet
+L10 Android,Keypad,Tablet
+L10 Android,Labels and Regulatory,Tablet
+L10 Android,Memory and SIM Card,Tablet
+L10 Android,Metal and Mag Frame,Tablet
+L10 Android,PCB Design and Components,Tablet
+L10 Android,Power,Tablet
+L10 Android,Power Adaptors,Tablet
+L10 Android,Scan Exit Window and Lens,Tablet
+L10 Android,"Soft Goods, Straps and Stylus",Tablet
+L10 Android,Switch,Tablet
+L10 Android,Touch Panel,Tablet
+L10 Android,Ultrasonic Welding,Tablet
+L10 Android,USB,Tablet
+L10 Android,Vehicle and Cable Adapter,Tablet
+L10 Android,"VHB, Fasteners and Adhesives",Tablet
+L10 Android,Wi-Fi,Tablet
+L10 Windows,Acoustics and Audio,Tablet
+L10 Windows,Antenna,Tablet
+L10 Windows,Battery and Interconnect,Tablet
+L10 Windows,Camera and Proximity Sensor,Tablet
+L10 Windows,Connectors and Flex Plating,Tablet
+L10 Windows,Cradles and Interconnect,Tablet
+L10 Windows,Display,Tablet
+L10 Windows,Enclosure,Tablet
+L10 Windows,GPS,Tablet
+L10 Windows,Health Care,Tablet
+L10 Windows,Keypad,Tablet
+L10 Windows,Labels and Regulatory,Tablet
+L10 Windows,Memory and SIM Card,Tablet
+L10 Windows,Metal and Mag Frame,Tablet
+L10 Windows,PCB Design and Components,Tablet
+L10 Windows,Power,Tablet
+L10 Windows,Power Adaptors,Tablet
+L10 Windows,Scan Exit Window and Lens,Tablet
+L10 Windows,"Soft Goods, Straps and Stylus",Tablet
+L10 Windows,Switch,Tablet
+L10 Windows,Touch Panel,Tablet
+L10 Windows,Ultrasonic Welding,Tablet
+L10 Windows,USB,Tablet
+L10 Windows,Vehicle and Cable Adapter,Tablet
+L10 Windows,"VHB, Fasteners and Adhesives",Tablet
+L10 Windows,Wi-Fi,Tablet
+L10AX Windows,Acoustics and Audio,Tablet
+L10AX Windows,Antenna,Tablet
+L10AX Windows,Battery and Interconnect,Tablet
+L10AX Windows,Camera and Proximity Sensor,Tablet
+L10AX Windows,Connectors and Flex Plating,Tablet
+L10AX Windows,Cradles and Interconnect,Tablet
+L10AX Windows,Display,Tablet
+L10AX Windows,Enclosure,Tablet
+L10AX Windows,GPS,Tablet
+L10AX Windows,Health Care,Tablet
+L10AX Windows,Keypad,Tablet
+L10AX Windows,Labels and Regulatory,Tablet
+L10AX Windows,Memory and SIM Card,Tablet
+L10AX Windows,Metal and Mag Frame,Tablet
+L10AX Windows,PCB Design and Components,Tablet
+L10AX Windows,Power,Tablet
+L10AX Windows,Power Adaptors,Tablet
+L10AX Windows,Scan Exit Window and Lens,Tablet
+L10AX Windows,"Soft Goods, Straps and Stylus",Tablet
+L10AX Windows,Switch,Tablet
+L10AX Windows,Touch Panel,Tablet
+L10AX Windows,Ultrasonic Welding,Tablet
+L10AX Windows,USB,Tablet
+L10AX Windows,Vehicle and Cable Adapter,Tablet
+L10AX Windows,"VHB, Fasteners and Adhesives",Tablet
+L10AX Windows,Wi-Fi,Tablet
+MC3300AX,Acoustics and Audio,Handheld
+MC3300AX,Antenna,Handheld
+MC3300AX,Battery and Interconnect,Handheld
+MC3300AX,Camera and Proximity Sensor,Handheld
+MC3300AX,Connectors and Flex Plating,Handheld
+MC3300AX,Cradles and Interconnect,Handheld
+MC3300AX,Display,Handheld
+MC3300AX,Enclosure,Handheld
+MC3300AX,GPS,Handheld
+MC3300AX,Health Care,Handheld
+MC3300AX,Keypad,Handheld
+MC3300AX,Labels and Regulatory,Handheld
+MC3300AX,Memory and SIM Card,Handheld
+MC3300AX,Metal and Mag Frame,Handheld
+MC3300AX,PCB Design and Components,Handheld
+MC3300AX,Power,Handheld
+MC3300AX,Power Adaptors,Handheld
+MC3300AX,Scan Exit Window and Lens,Handheld
+MC3300AX,"Soft Goods, Straps and Stylus",Handheld
+MC3300AX,Switch,Handheld
+MC3300AX,Touch Panel,Handheld
+MC3300AX,Trigger,Handheld
+MC3300AX,Ultrasonic Welding,Handheld
+MC3300AX,USB,Handheld
+MC3300AX,Vehicle and Cable Adapter,Handheld
+MC3300AX,"VHB, Fasteners and Adhesives",Handheld
+MC3300AX,Wi-Fi,Handheld
+MC93,Acoustics and Audio,Handheld
+MC93,Antenna,Handheld
+MC93,Battery and Interconnect,Handheld
+MC93,Camera and Proximity Sensor,Handheld
+MC93,Connectors and Flex Plating,Handheld
+MC93,Cradles and Interconnect,Handheld
+MC93,Display,Handheld
+MC93,Enclosure,Handheld
+MC93,GPS,Handheld
+MC93,Health Care,Handheld
+MC93,Keypad,Handheld
+MC93,Labels and Regulatory,Handheld
+MC93,Memory and SIM Card,Handheld
+MC93,Metal and Mag Frame,Handheld
+MC93,PCB Design and Components,Handheld
+MC93,Power,Handheld
+MC93,Power Adaptors,Handheld
+MC93,Scan Exit Window and Lens,Handheld
+MC93,"Soft Goods, Straps and Stylus",Handheld
+MC93,Switch,Handheld
+MC93,Touch Panel,Handheld
+MC93,Trigger,Handheld
+MC93,Ultrasonic Welding,Handheld
+MC93,USB,Handheld
+MC93,Vehicle and Cable Adapter,Handheld
+MC93,"VHB, Fasteners and Adhesives",Handheld
+MC93,Wi-Fi,Handheld
+RS5000,Acoustics and Audio,Wearable
+RS5000,Antenna,Wearable
+RS5000,Battery and Interconnect,Wearable
+RS5000,Camera and Proximity Sensor,Wearable
+RS5000,Connectors and Flex Plating,Wearable
+RS5000,Cradles and Interconnect,Wearable
+RS5000,Enclosure,Wearable
+RS5000,Health Care,Wearable
+RS5000,Labels and Regulatory,Wearable
+RS5000,Memory and SIM Card,Wearable
+RS5000,Metal and Mag Frame,Wearable
+RS5000,PCB Design and Components,Wearable
+RS5000,Power,Wearable
+RS5000,Power Adaptors,Wearable
+RS5000,Scan Exit Window and Lens,Wearable
+RS5000,"Soft Goods, Straps and Stylus",Wearable
+RS5000,Switch,Wearable
+RS5000,Trigger,Wearable
+RS5000,Ultrasonic Welding,Wearable
+RS5000,Vehicle and Cable Adapter,Wearable
+RS5000,"VHB, Fasteners and Adhesives",Wearable
+RS5000,Wi-Fi,Wearable
+RS51,Acoustics and Audio,Wearable
+RS51,Antenna,Wearable
+RS51,Battery and Interconnect,Wearable
+RS51,Camera and Proximity Sensor,Wearable
+RS51,Connectors and Flex Plating,Wearable
+RS51,Cradles and Interconnect,Wearable
+RS51,Enclosure,Wearable
+RS51,Health Care,Wearable
+RS51,Labels and Regulatory,Wearable
+RS51,Memory and SIM Card,Wearable
+RS51,Metal and Mag Frame,Wearable
+RS51,PCB Design and Components,Wearable
+RS51,Power,Wearable
+RS51,Power Adaptors,Wearable
+RS51,Scan Exit Window and Lens,Wearable
+RS51,"Soft Goods, Straps and Stylus",Wearable
+RS51,Switch,Wearable
+RS51,Trigger,Wearable
+RS51,Ultrasonic Welding,Wearable
+RS51,Vehicle and Cable Adapter,Wearable
+RS51,"VHB, Fasteners and Adhesives",Wearable
+RS51,Wi-Fi,Wearable
+TC21/26,Acoustics and Audio,Handheld
+TC21/26,Antenna,Handheld
+TC21/26,Battery and Interconnect,Handheld
+TC21/26,Camera and Proximity Sensor,Handheld
+TC21/26,Connectors and Flex Plating,Handheld
+TC21/26,Cradles and Interconnect,Handheld
+TC21/26,Display,Handheld
+TC21/26,Enclosure,Handheld
+TC21/26,GPS,Handheld
+TC21/26,Health Care,Handheld
+TC21/26,Keypad,Handheld
+TC21/26,Labels and Regulatory,Handheld
+TC21/26,Memory and SIM Card,Handheld
+TC21/26,Metal and Mag Frame,Handheld
+TC21/26,PCB Design and Components,Handheld
+TC21/26,Power,Handheld
+TC21/26,Power Adaptors,Handheld
+TC21/26,Scan Exit Window and Lens,Handheld
+TC21/26,"Soft Goods, Straps and Stylus",Handheld
+TC21/26,Switch,Handheld
+TC21/26,Touch Panel,Handheld
+TC21/26,Trigger,Handheld
+TC21/26,Ultrasonic Welding,Handheld
+TC21/26,USB,Handheld
+TC21/26,Vehicle and Cable Adapter,Handheld
+TC21/26,"VHB, Fasteners and Adhesives",Handheld
+TC21/26,Wi-Fi,Handheld
+TC52 Aslan,Acoustics and Audio,Handheld
+TC52 Aslan,Antenna,Handheld
+TC52 Aslan,Battery and Interconnect,Handheld
+TC52 Aslan,Camera and Proximity Sensor,Handheld
+TC52 Aslan,Connectors and Flex Plating,Handheld
+TC52 Aslan,Cradles and Interconnect,Handheld
+TC52 Aslan,Display,Handheld
+TC52 Aslan,Enclosure,Handheld
+TC52 Aslan,GPS,Handheld
+TC52 Aslan,Health Care,Handheld
+TC52 Aslan,Keypad,Handheld
+TC52 Aslan,Labels and Regulatory,Handheld
+TC52 Aslan,Memory and SIM Card,Handheld
+TC52 Aslan,Metal and Mag Frame,Handheld
+TC52 Aslan,PCB Design and Components,Handheld
+TC52 Aslan,Power,Handheld
+TC52 Aslan,Power Adaptors,Handheld
+TC52 Aslan,Scan Exit Window and Lens,Handheld
+TC52 Aslan,"Soft Goods, Straps and Stylus",Handheld
+TC52 Aslan,Switch,Handheld
+TC52 Aslan,Touch Panel,Handheld
+TC52 Aslan,Trigger,Handheld
+TC52 Aslan,Ultrasonic Welding,Handheld
+TC52 Aslan,USB,Handheld
+TC52 Aslan,Vehicle and Cable Adapter,Handheld
+TC52 Aslan,"VHB, Fasteners and Adhesives",Handheld
+TC52 Aslan,Wi-Fi,Handheld
+TC52/57 Lightning,Acoustics and Audio,Handheld
+TC52/57 Lightning,Antenna,Handheld
+TC52/57 Lightning,Battery and Interconnect,Handheld
+TC52/57 Lightning,Camera and Proximity Sensor,Handheld
+TC52/57 Lightning,Connectors and Flex Plating,Handheld
+TC52/57 Lightning,Cradles and Interconnect,Handheld
+TC52/57 Lightning,Display,Handheld
+TC52/57 Lightning,Enclosure,Handheld
+TC52/57 Lightning,GPS,Handheld
+TC52/57 Lightning,Health Care,Handheld
+TC52/57 Lightning,Keypad,Handheld
+TC52/57 Lightning,Labels and Regulatory,Handheld
+TC52/57 Lightning,Memory and SIM Card,Handheld
+TC52/57 Lightning,Metal and Mag Frame,Handheld
+TC52/57 Lightning,PCB Design and Components,Handheld
+TC52/57 Lightning,Power,Handheld
+TC52/57 Lightning,Power Adaptors,Handheld
+TC52/57 Lightning,Scan Exit Window and Lens,Handheld
+TC52/57 Lightning,"Soft Goods, Straps and Stylus",Handheld
+TC52/57 Lightning,Switch,Handheld
+TC52/57 Lightning,Touch Panel,Handheld
+TC52/57 Lightning,Trigger,Handheld
+TC52/57 Lightning,Ultrasonic Welding,Handheld
+TC52/57 Lightning,USB,Handheld
+TC52/57 Lightning,Vehicle and Cable Adapter,Handheld
+TC52/57 Lightning,"VHB, Fasteners and Adhesives",Handheld
+TC52/57 Lightning,Wi-Fi,Handheld
+TC72,Acoustics and Audio,Handheld
+TC72,Antenna,Handheld
+TC72,Battery and Interconnect,Handheld
+TC72,Camera and Proximity Sensor,Handheld
+TC72,Connectors and Flex Plating,Handheld
+TC72,Cradles and Interconnect,Handheld
+TC72,Display,Handheld
+TC72,Enclosure,Handheld
+TC72,GPS,Handheld
+TC72,Health Care,Handheld
+TC72,Keypad,Handheld
+TC72,Labels and Regulatory,Handheld
+TC72,Memory and SIM Card,Handheld
+TC72,Metal and Mag Frame,Handheld
+TC72,PCB Design and Components,Handheld
+TC72,Power,Handheld
+TC72,Power Adaptors,Handheld
+TC72,Scan Exit Window and Lens,Handheld
+TC72,"Soft Goods, Straps and Stylus",Handheld
+TC72,Switch,Handheld
+TC72,Touch Panel,Handheld
+TC72,Trigger,Handheld
+TC72,Ultrasonic Welding,Handheld
+TC72,USB,Handheld
+TC72,Vehicle and Cable Adapter,Handheld
+TC72,"VHB, Fasteners and Adhesives",Handheld
+TC72,Wi-Fi,Handheld
+WS50,Acoustics and Audio,Wearable
+WS50,Antenna,Wearable
+WS50,Battery and Interconnect,Wearable
+WS50,Camera and Proximity Sensor,Wearable
+WS50,Connectors and Flex Plating,Wearable
+WS50,Cradles and Interconnect,Wearable
+WS50,Display,Wearable
+WS50,Enclosure,Wearable
+WS50,GPS,Wearable
+WS50,Labels and Regulatory,Wearable
+WS50,Memory and SIM Card,Wearable
+WS50,Metal and Mag Frame,Wearable
+WS50,PCB Design and Components,Wearable
+WS50,Power,Wearable
+WS50,Power Adaptors,Wearable
+WS50,Scan Exit Window and Lens,Wearable
+WS50,"Soft Goods, Straps and Stylus",Wearable
+WS50,Switch,Wearable
+WS50,Touch Panel,Wearable
+WS50,Trigger,Wearable
+WS50,Ultrasonic Welding,Wearable
+WS50,USB,Wearable
+WS50,Vehicle and Cable Adapter,Wearable
+WS50,"VHB, Fasteners and Adhesives",Wearable
+WS50,Wi-Fi,Wearable
+ET60/65,Acoustics and Audio,Tablet
+ET60/65,Antenna,Tablet
+ET60/65,Battery and Interconnect,Tablet
+ET60/65,Camera and Proximity Sensor,Tablet
+ET60/65,Connectors and Flex Plating,Tablet
+ET60/65,Cradles and Interconnect,Tablet
+ET60/65,Display,Tablet
+ET60/65,Enclosure,Tablet
+ET60/65,GPS,Tablet
+ET60/65,Health Care,Tablet
+ET60/65,Keypad,Tablet
+ET60/65,Labels and Regulatory,Tablet
+ET60/65,Memory and SIM Card,Tablet
+ET60/65,Metal and Mag Frame,Tablet
+ET60/65,PCB Design and Components,Tablet
+ET60/65,Power,Tablet
+ET60/65,Power Adaptors,Tablet
+ET60/65,Scan Exit Window and Lens,Tablet
+ET60/65,"Soft Goods, Straps and Stylus",Tablet
+ET60/65,Switch,Tablet
+ET60/65,Touch Panel,Tablet
+ET60/65,Ultrasonic Welding,Tablet
+ET60/65,USB,Tablet
+ET60/65,Vehicle and Cable Adapter,Tablet
+ET60/65,"VHB, Fasteners and Adhesives",Tablet
+ET60/65,Wi-Fi,Tablet
+ET80/85,Acoustics and Audio,Tablet
+ET80/85,Antenna,Tablet
+ET80/85,Battery and Interconnect,Tablet
+ET80/85,Camera and Proximity Sensor,Tablet
+ET80/85,Connectors and Flex Plating,Tablet
+ET80/85,Cradles and Interconnect,Tablet
+ET80/85,Display,Tablet
+ET80/85,Enclosure,Tablet
+ET80/85,GPS,Tablet
+ET80/85,Health Care,Tablet
+ET80/85,Keypad,Tablet
+ET80/85,Labels and Regulatory,Tablet
+ET80/85,Memory and SIM Card,Tablet
+ET80/85,Metal and Mag Frame,Tablet
+ET80/85,PCB Design and Components,Tablet
+ET80/85,Power,Tablet
+ET80/85,Power Adaptors,Tablet
+ET80/85,Scan Exit Window and Lens,Tablet
+ET80/85,"Soft Goods, Straps and Stylus",Tablet
+ET80/85,Switch,Tablet
+ET80/85,Touch Panel,Tablet
+ET80/85,Ultrasonic Welding,Tablet
+ET80/85,USB,Tablet
+ET80/85,Vehicle and Cable Adapter,Tablet
+ET80/85,"VHB, Fasteners and Adhesives",Tablet
+ET80/85,Wi-Fi,Tablet
+MC3300AX,Acoustics and Audio,Handheld
+MC3300AX,Antenna,Handheld
+MC3300AX,Battery and Interconnect,Handheld
+MC3300AX,Camera and Proximity Sensor,Handheld
+MC3300AX,Connectors and Flex Plating,Handheld
+MC3300AX,Cradles and Interconnect,Handheld
+MC3300AX,Display,Handheld
+MC3300AX,Enclosure,Handheld
+MC3300AX,GPS,Handheld
+MC3300AX,Health Care,Handheld
+MC3300AX,Keypad,Handheld
+MC3300AX,Labels and Regulatory,Handheld
+MC3300AX,Memory and SIM Card,Handheld
+MC3300AX,Metal and Mag Frame,Handheld
+MC3300AX,PCB Design and Components,Handheld
+MC3300AX,Power,Handheld
+MC3300AX,Power Adaptors,Handheld
+MC3300AX,Scan Exit Window and Lens,Handheld
+MC3300AX,"Soft Goods, Straps and Stylus",Handheld
+MC3300AX,Switch,Handheld
+MC3300AX,Touch Panel,Handheld
+MC3300AX,Trigger,Handheld
+MC3300AX,Ultrasonic Welding,Handheld
+MC3300AX,USB,Handheld
+MC3300AX,Vehicle and Cable Adapter,Handheld
+MC3300AX,"VHB, Fasteners and Adhesives",Handheld
+MC3300AX,Wi-Fi,Handheld
+MC94,Acoustics and Audio,Handheld
+MC94,Antenna,Handheld
+MC94,Battery and Interconnect,Handheld
+MC94,Camera and Proximity Sensor,Handheld
+MC94,Connectors and Flex Plating,Handheld
+MC94,Cradles and Interconnect,Handheld
+MC94,Display,Handheld
+MC94,Enclosure,Handheld
+MC94,GPS,Handheld
+MC94,Health Care,Handheld
+MC94,Keypad,Handheld
+MC94,Labels and Regulatory,Handheld
+MC94,Memory and SIM Card,Handheld
+MC94,Metal and Mag Frame,Handheld
+MC94,PCB Design and Components,Handheld
+MC94,Power,Handheld
+MC94,Power Adaptors,Handheld
+MC94,Scan Exit Window and Lens,Handheld
+MC94,"Soft Goods, Straps and Stylus",Handheld
+MC94,Switch,Handheld
+MC94,Touch Panel,Handheld
+MC94,Trigger,Handheld
+MC94,Ultrasonic Welding,Handheld
+MC94,USB,Handheld
+MC94,Vehicle and Cable Adapter,Handheld
+MC94,"VHB, Fasteners and Adhesives",Handheld
+MC94,Wi-Fi,Handheld
+PS30,Acoustics and Audio,Handheld
+PS30,Antenna,Handheld
+PS30,Battery and Interconnect,Handheld
+PS30,Camera and Proximity Sensor,Handheld
+PS30,Connectors and Flex Plating,Handheld
+PS30,Cradles and Interconnect,Handheld
+PS30,Display,Handheld
+PS30,Enclosure,Handheld
+PS30,GPS,Handheld
+PS30,Health Care,Handheld
+PS30,Keypad,Handheld
+PS30,Labels and Regulatory,Handheld
+PS30,Memory and SIM Card,Handheld
+PS30,Metal and Mag Frame,Handheld
+PS30,PCB Design and Components,Handheld
+PS30,Power,Handheld
+PS30,Power Adaptors,Handheld
+PS30,Scan Exit Window and Lens,Handheld
+PS30,"Soft Goods, Straps and Stylus",Handheld
+PS30,Switch,Handheld
+PS30,Touch Panel,Handheld
+PS30,Trigger,Handheld
+PS30,Ultrasonic Welding,Handheld
+PS30,USB,Handheld
+PS30,Vehicle and Cable Adapter,Handheld
+PS30,"VHB, Fasteners and Adhesives",Handheld
+PS30,Wi-Fi,Handheld
+TC22/27,Acoustics and Audio,Handheld
+TC22/27,Antenna,Handheld
+TC22/27,Battery and Interconnect,Handheld
+TC22/27,Camera and Proximity Sensor,Handheld
+TC22/27,Connectors and Flex Plating,Handheld
+TC22/27,Cradles and Interconnect,Handheld
+TC22/27,Display,Handheld
+TC22/27,Enclosure,Handheld
+TC22/27,GPS,Handheld
+TC22/27,Health Care,Handheld
+TC22/27,Keypad,Handheld
+TC22/27,Labels and Regulatory,Handheld
+TC22/27,Memory and SIM Card,Handheld
+TC22/27,Metal and Mag Frame,Handheld
+TC22/27,PCB Design and Components,Handheld
+TC22/27,Power,Handheld
+TC22/27,Power Adaptors,Handheld
+TC22/27,Scan Exit Window and Lens,Handheld
+TC22/27,"Soft Goods, Straps and Stylus",Handheld
+TC22/27,Switch,Handheld
+TC22/27,Touch Panel,Handheld
+TC22/27,Trigger,Handheld
+TC22/27,Ultrasonic Welding,Handheld
+TC22/27,USB,Handheld
+TC22/27,Vehicle and Cable Adapter,Handheld
+TC22/27,"VHB, Fasteners and Adhesives",Handheld
+TC22/27,Wi-Fi,Handheld
+TC53,Acoustics and Audio,Handheld
+TC53,Antenna,Handheld
+TC53,Battery and Interconnect,Handheld
+TC53,Camera and Proximity Sensor,Handheld
+TC53,Connectors and Flex Plating,Handheld
+TC53,Cradles and Interconnect,Handheld
+TC53,Display,Handheld
+TC53,Enclosure,Handheld
+TC53,GPS,Handheld
+TC53,Health Care,Handheld
+TC53,Keypad,Handheld
+TC53,Labels and Regulatory,Handheld
+TC53,Memory and SIM Card,Handheld
+TC53,Metal and Mag Frame,Handheld
+TC53,PCB Design and Components,Handheld
+TC53,Power,Handheld
+TC53,Power Adaptors,Handheld
+TC53,Scan Exit Window and Lens,Handheld
+TC53,"Soft Goods, Straps and Stylus",Handheld
+TC53,Switch,Handheld
+TC53,Touch Panel,Handheld
+TC53,Trigger,Handheld
+TC53,Ultrasonic Welding,Handheld
+TC53,USB,Handheld
+TC53,Vehicle and Cable Adapter,Handheld
+TC53,"VHB, Fasteners and Adhesives",Handheld
+TC53,Wi-Fi,Handheld
+TC53e/58e,Acoustics and Audio,Handheld
+TC53e/58e,Antenna,Handheld
+TC53e/58e,Battery and Interconnect,Handheld
+TC53e/58e,Camera and Proximity Sensor,Handheld
+TC53e/58e,Connectors and Flex Plating,Handheld
+TC53e/58e,Cradles and Interconnect,Handheld
+TC53e/58e,Display,Handheld
+TC53e/58e,Enclosure,Handheld
+TC53e/58e,GPS,Handheld
+TC53e/58e,Health Care,Handheld
+TC53e/58e,Keypad,Handheld
+TC53e/58e,Labels and Regulatory,Handheld
+TC53e/58e,Memory and SIM Card,Handheld
+TC53e/58e,Metal and Mag Frame,Handheld
+TC53e/58e,PCB Design and Components,Handheld
+TC53e/58e,Power,Handheld
+TC53e/58e,Power Adaptors,Handheld
+TC53e/58e,Scan Exit Window and Lens,Handheld
+TC53e/58e,"Soft Goods, Straps and Stylus",Handheld
+TC53e/58e,Switch,Handheld
+TC53e/58e,Touch Panel,Handheld
+TC53e/58e,Trigger,Handheld
+TC53e/58e,Ultrasonic Welding,Handheld
+TC53e/58e,USB,Handheld
+TC53e/58e,Vehicle and Cable Adapter,Handheld
+TC53e/58e,"VHB, Fasteners and Adhesives",Handheld
+TC53e/58e,Wi-Fi,Handheld
+WT63,Acoustics and Audio,Wearable
+WT63,Antenna,Wearable
+WT63,Battery and Interconnect,Wearable
+WT63,Camera and Proximity Sensor,Wearable
+WT63,Connectors and Flex Plating,Wearable
+WT63,Cradles and Interconnect,Wearable
+WT63,Display,Wearable
+WT63,Enclosure,Wearable
+WT63,GPS,Wearable
+WT63,Health Care,Wearable
+WT63,Keypad,Wearable
+WT63,Labels and Regulatory,Wearable
+WT63,Memory and SIM Card,Wearable
+WT63,Metal and Mag Frame,Wearable
+WT63,PCB Design and Components,Wearable
+WT63,Power,Wearable
+WT63,Power Adaptors,Wearable
+WT63,"Soft Goods, Straps and Stylus",Wearable
+WT63,Switch,Wearable
+WT63,Touch Panel,Wearable
+WT63,Ultrasonic Welding,Wearable
+WT63,USB,Wearable
+WT63,Vehicle and Cable Adapter,Wearable
+WT63,"VHB, Fasteners and Adhesives",Wearable
+WT63,Wi-Fi,Wearable
+VC83,Acoustics and Audio,Vehicle Mount
+VC83,Antenna,Vehicle Mount
+VC83,Battery and Interconnect,Vehicle Mount
+VC83,Connectors and Flex Plating,Vehicle Mount
+VC83,Display,Vehicle Mount
+VC83,Enclosure,Vehicle Mount
+VC83,Keypad,Vehicle Mount
+VC83,Labels and Regulatory,Vehicle Mount
+VC83,Memory and SIM Card,Vehicle Mount
+VC83,Metal and Mag Frame,Vehicle Mount
+VC83,PCB Design and Components,Vehicle Mount
+VC83,Power,Vehicle Mount
+VC83,Power Adaptors,Vehicle Mount
+VC83,"Soft Goods, Straps and Stylus",Vehicle Mount
+VC83,Switch,Vehicle Mount
+VC83,Touch Panel,Vehicle Mount
+VC83,Ultrasonic Welding,Vehicle Mount
+VC83,USB,Vehicle Mount
+VC83,Vehicle and Cable Adapter,Vehicle Mount
+VC83,"VHB, Fasteners and Adhesives",Vehicle Mount
+VC83,Wi-Fi,Vehicle Mount
